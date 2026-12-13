@@ -8,3 +8,7 @@ __pycache__/
 .DS_Store
 **/.DS_Store
 Thumbs.db
+
+# Handoff kit: specs, reports and the ledger stay local
+.agents/handoff/INDEX.md
+.agents/handoff/TASK-*
