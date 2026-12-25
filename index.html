@@ -20,6 +20,8 @@
         integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous"
         referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="styles.css">
+    <script src="flags.saved.js"></script>
+    <script src="feature-flags.js"></script>
     <script src="script.js" defer></script>
 </head>
 
@@ -39,13 +41,13 @@
                                 rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                             <a class="social-icon" href="https://leetcode.com/u/vizz1006/" target="_blank"
                                 rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
-                            <a class="social-icon" href="https://pixel-photos.netlify.app/" target="_blank"
+                            <a data-flag="photographyLink" class="social-icon" href="https://pixel-photos.netlify.app/" target="_blank"
                                 rel="noopener" aria-label="Photography"><i class="fa-solid fa-camera"></i></a>
                         </div>
                         <ul class="contact-list hero-contact-text">
-                            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:vishal2310253@ssn.edu.in"
+                            <li data-flag="contactEmail"><i class="fa-solid fa-envelope"></i> <a href="mailto:vishal2310253@ssn.edu.in"
                                     aria-label="Email Vishal">vishal2310253@ssn.edu.in</a></li>
-                            <li><i class="fa-solid fa-phone"></i> <a href="tel:+916382345578"
+                            <li data-flag="contactPhone"><i class="fa-solid fa-phone"></i> <a href="tel:+916382345578"
                                     aria-label="Call Vishal">+91 63823 45578</a></li>
                         </ul>
                     </div>
@@ -67,7 +69,7 @@
             </div>
         </section>
 
-        <section id="education" class="section fade-section deferred">
+        <section id="education" data-flag="education" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Education</h2>
                 <div class="education-list">
@@ -101,7 +103,7 @@
             </div>
         </section>
 
-        <section id="experience" class="section fade-section deferred">
+        <section id="experience" data-flag="experience" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Experience</h2>
                 <div class="experience-grid">
@@ -123,7 +125,7 @@
             </div>
         </section>
 
-        <section id="projects" class="section fade-section deferred">
+        <section id="projects" data-flag="projects" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Projects</h2>
                 <div class="project-list">
@@ -271,7 +273,7 @@
             </div>
         </section>
 
-        <section id="publications" class="section fade-section deferred">
+        <section id="publications" data-flag="publications" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Publications</h2>
                 <div class="publication-list">
@@ -328,7 +330,7 @@
             </div>
         </section>
 
-        <section id="skills" class="section fade-section deferred">
+        <section id="skills" data-flag="skills" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Skills</h2>
                 <div class="skills-grid">
@@ -403,7 +405,7 @@
             </div>
         </section>
 
-        <section id="achievements" class="section fade-section deferred">
+        <section id="achievements" data-flag="achievements" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Achievements</h2>
                 <div class="achievement-list">
@@ -446,7 +448,7 @@
             </div>
         </section>
 
-        <section id="certifications" class="section fade-section deferred">
+        <section id="certifications" data-flag="certifications" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Certifications</h2>
                 <div class="cert-list">
@@ -476,7 +478,7 @@
             </div>
         </section>
 
-        <section id="clubs" class="section fade-section deferred">
+        <section id="clubs" data-flag="clubs" class="section fade-section deferred">
             <div class="container">
                 <h2 class="section-title">Clubs &amp; Activities</h2>
                 <div class="experience-grid">
@@ -614,7 +616,7 @@
                     rel="noopener" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a></li>
             <li><a class="footer-icon-link" href="https://leetcode.com/u/vizz1006/" target="_blank" rel="noopener"
                     aria-label="LeetCode profile"><i class="fa-solid fa-code"></i></a></li>
-            <li><a class="footer-icon-link" href="https://pixel-photos.netlify.app/" target="_blank" rel="noopener"
+            <li data-flag="photographyLink"><a class="footer-icon-link" href="https://pixel-photos.netlify.app/" target="_blank" rel="noopener"
                     aria-label="Photography"><i class="fa-solid fa-camera"></i></a></li>
         </ul>
     </footer>
